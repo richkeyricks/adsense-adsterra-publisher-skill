@@ -11,6 +11,23 @@
 [![Website](https://img.shields.io/badge/richkeyrick.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://richkeyrick.com)
 [![YouTube](https://img.shields.io/badge/YouTube_@richkeyrick-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@richkeyrick)
 
+
+[![New Release v1.0.0](https://img.shields.io/badge/NEW_RELEASE-v1.0.0-FF6B00?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill/releases)
+[![Discussions](https://img.shields.io/badge/JOIN_DISCUSSIONS-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill/discussions)
+[![Read Indonesian](https://img.shields.io/badge/BACA_BAHASA_INDONESIA-DC2626?style=for-the-badge)](README.id.md)
+[![Quick Start](https://img.shields.io/badge/QUICK_START-059669?style=for-the-badge)](guides/quick-start.md)
+[![Compliance](https://img.shields.io/badge/COMPLIANCE_AUDIT-B45309?style=for-the-badge)](references/compliance.md)
+[![CPM Playbook](https://img.shields.io/badge/CPM_PLAYBOOK-2563EB?style=for-the-badge)](references/cpm-playbook.md)
+
+![AdSense](https://img.shields.io/badge/Google_AdSense-4285F4?style=flat-square&logo=google&logoColor=white)
+![Adsterra](https://img.shields.io/badge/Adsterra-E11D48?style=flat-square)
+![Python](https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white)
+![AI Agent Skill](https://img.shields.io/badge/AI_Agent_Skill-111827?style=flat-square)
+![Teknologi Viral](https://img.shields.io/badge/Teknologi_Viral-ecosystem-0EA5E9?style=flat-square)
+![RichKeyRick](https://img.shields.io/badge/RichKeyRick-original_work-FFD700?style=flat-square&logoColor=black)
+![Policy Safe](https://img.shields.io/badge/Policy_Safe-native_and_banner-16A34A?style=flat-square)
+![No Malware](https://img.shields.io/badge/Clean_code-no_secrets_no_tracking-065F46?style=flat-square)
+
 ![GitHub stars](https://img.shields.io/github/stars/richkeyricks/adsense-adsterra-publisher-skill?style=social)
 ![GitHub forks](https://img.shields.io/github/forks/richkeyricks/adsense-adsterra-publisher-skill?style=social)
 ![License MIT](https://img.shields.io/badge/license-MIT-green)
