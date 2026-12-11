@@ -1,4 +1,4 @@
-![Publisher Revenue AdSense Adsterra Playbook](assets/banner.webp)
+<img src="assets/banner.webp" alt="Publisher Revenue AdSense Adsterra Playbook">
 
 <p align="center"><img src="assets/logo.webp" width="160" alt="Publisher Revenue shield logo"></p>
 
@@ -7,45 +7,45 @@
 **Two ad networks. One website. Zero policy violations.** Run Google AdSense and Adsterra side by side, raise CPM and RPM, and keep the account that pays you alive. Every publisher has heard the horror story: one aggressive format, one warning, one closed account, years of work gone overnight. This playbook is the map around that cliff, distilled from all 881 Adsterra blog articles, with the 280 English and Indonesian publisher articles read in full.
 
 <p align="center">
-[![Star this repo](https://img.shields.io/badge/Star_this_repo-FFD700?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill)<br>
-[![Follow RichKeyRick](https://img.shields.io/badge/Follow_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks)<br>
-[![Website](https://img.shields.io/badge/richkeyrick.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://richkeyrick.com)<br>
-[![YouTube](https://img.shields.io/badge/YouTube_@richkeyrick-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@richkeyrick)<br>
+<a href="https://github.com/richkeyricks/adsense-adsterra-publisher-skill"><img src="https://img.shields.io/badge/Star_this_repo-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="Star this repo"></a><br>
+<a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/Follow_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black" alt="Follow RichKeyRick"></a><br>
+<a href="https://richkeyrick.com"><img src="https://img.shields.io/badge/richkeyrick.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a><br>
+<a href="https://www.youtube.com/@richkeyrick"><img src="https://img.shields.io/badge/YouTube_@richkeyrick-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a><br>
 </p>
 
 
 <p align="center">
-[![New Release v1.0.0](https://img.shields.io/badge/NEW_RELEASE-v1.0.0-FF6B00?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill/releases)<br>
-[![Discussions](https://img.shields.io/badge/JOIN_DISCUSSIONS-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill/discussions)<br>
-[![Read Indonesian](https://img.shields.io/badge/BACA_BAHASA_INDONESIA-DC2626?style=for-the-badge)](README.id.md)<br>
-[![Quick Start](https://img.shields.io/badge/QUICK_START-059669?style=for-the-badge)](guides/quick-start.md)<br>
-[![Compliance](https://img.shields.io/badge/COMPLIANCE_AUDIT-B45309?style=for-the-badge)](references/compliance.md)<br>
-[![CPM Playbook](https://img.shields.io/badge/CPM_PLAYBOOK-2563EB?style=for-the-badge)](references/cpm-playbook.md)<br>
+<a href="https://github.com/richkeyricks/adsense-adsterra-publisher-skill/releases"><img src="https://img.shields.io/badge/NEW_RELEASE-v1.0.0-FF6B00?style=for-the-badge&logo=rocket&logoColor=white" alt="New Release v1.0.0"></a><br>
+<a href="https://github.com/richkeyricks/adsense-adsterra-publisher-skill/discussions"><img src="https://img.shields.io/badge/JOIN_DISCUSSIONS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Discussions"></a><br>
+<a href="README.id.md"><img src="https://img.shields.io/badge/BACA_BAHASA_INDONESIA-DC2626?style=for-the-badge" alt="Read Indonesian"></a><br>
+<a href="guides/quick-start.md"><img src="https://img.shields.io/badge/QUICK_START-059669?style=for-the-badge" alt="Quick Start"></a><br>
+<a href="references/compliance.md"><img src="https://img.shields.io/badge/COMPLIANCE_AUDIT-B45309?style=for-the-badge" alt="Compliance"></a><br>
+<a href="references/cpm-playbook.md"><img src="https://img.shields.io/badge/CPM_PLAYBOOK-2563EB?style=for-the-badge" alt="CPM Playbook"></a><br>
 </p>
 
 <p align="center">
-![AdSense](https://img.shields.io/badge/Google_AdSense-4285F4?style=flat-square&logo=google&logoColor=white)<br>
-![Adsterra](https://img.shields.io/badge/Adsterra-E11D48?style=flat-square)<br>
-![Python](https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white)<br>
-![AI Agent Skill](https://img.shields.io/badge/AI_Agent_Skill-111827?style=flat-square)<br>
-![Teknologi Viral](https://img.shields.io/badge/Teknologi_Viral-ecosystem-0EA5E9?style=flat-square)<br>
-![RichKeyRick](https://img.shields.io/badge/RichKeyRick-original_work-FFD700?style=flat-square&logoColor=black)<br>
-![Policy Safe](https://img.shields.io/badge/Policy_Safe-native_and_banner-16A34A?style=flat-square)<br>
-![No Malware](https://img.shields.io/badge/Clean_code-no_secrets_no_tracking-065F46?style=flat-square)<br>
+<img src="https://img.shields.io/badge/Google_AdSense-4285F4?style=flat-square&logo=google&logoColor=white" alt="AdSense"><br>
+<img src="https://img.shields.io/badge/Adsterra-E11D48?style=flat-square" alt="Adsterra"><br>
+<img src="https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"><br>
+<img src="https://img.shields.io/badge/AI_Agent_Skill-111827?style=flat-square" alt="AI Agent Skill"><br>
+<img src="https://img.shields.io/badge/Teknologi_Viral-ecosystem-0EA5E9?style=flat-square" alt="Teknologi Viral"><br>
+<img src="https://img.shields.io/badge/RichKeyRick-original_work-FFD700?style=flat-square&logoColor=black" alt="RichKeyRick"><br>
+<img src="https://img.shields.io/badge/Policy_Safe-native_and_banner-16A34A?style=flat-square" alt="Policy Safe"><br>
+<img src="https://img.shields.io/badge/Clean_code-no_secrets_no_tracking-065F46?style=flat-square" alt="No Malware"><br>
 </p>
 
 <p align="center">
-![GitHub stars](https://img.shields.io/github/stars/richkeyricks/adsense-adsterra-publisher-skill?style=social)<br>
-![GitHub forks](https://img.shields.io/github/forks/richkeyricks/adsense-adsterra-publisher-skill?style=social)<br>
-![License MIT](https://img.shields.io/badge/license-MIT-green)<br>
-![Policy safe](https://img.shields.io/badge/policy-safe_native_and_banner_only-gold)<br>
-![No secrets](https://img.shields.io/badge/no_secrets-tokens_via_environment-blue)<br>
-![Read only API](https://img.shields.io/badge/API-read_only-cyan)<br>
+<img src="https://img.shields.io/github/stars/richkeyricks/adsense-adsterra-publisher-skill?style=social" alt="GitHub stars"><br>
+<img src="https://img.shields.io/github/forks/richkeyricks/adsense-adsterra-publisher-skill?style=social" alt="GitHub forks"><br>
+<img src="https://img.shields.io/badge/license-MIT-green" alt="License MIT"><br>
+<img src="https://img.shields.io/badge/policy-safe_native_and_banner_only-gold" alt="Policy safe"><br>
+<img src="https://img.shields.io/badge/no_secrets-tokens_via_environment-blue" alt="No secrets"><br>
+<img src="https://img.shields.io/badge/API-read_only-cyan" alt="Read only API"><br>
 </p>
 
 
 <p align="center">
-[![Star this repo, if this playbook saved your account](assets/star-this-repo.webp)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill)<br>
+<a href="https://github.com/richkeyricks/adsense-adsterra-publisher-skill"><img src="assets/star-this-repo.webp" alt="Star this repo, if this playbook saved your account"></a><br>
 </p>
 
 ## Your account took years to build. Protecting it takes one star.
@@ -53,8 +53,8 @@
 This research took a very long time. Every one of the 881 Adsterra blog articles was inventoried and classified, the 280 English and Indonesian publisher articles were read in full, and each rule was checked against AdSense policy before it earned a place here. It was slow, careful work, done so your account does not pay the tuition. If it saved your AdSense account, raised your RPM, or stopped you from installing a format that would have closed your account, **please be generous: follow RichKeyRick and give this repository a star**. One click tells the next publisher this is worth trusting, and tells us the long hours were worth it and to keep updating it.
 
 <p align="center">
-[![Star this repo](https://img.shields.io/badge/STAR_THIS_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill)<br>
-[![Follow RichKeyRick](https://img.shields.io/badge/FOLLOW_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks)<br>
+<a href="https://github.com/richkeyricks/adsense-adsterra-publisher-skill"><img src="https://img.shields.io/badge/STAR_THIS_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="Star this repo"></a><br>
+<a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/FOLLOW_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black" alt="Follow RichKeyRick"></a><br>
 </p>
 
 ## The revenue equation
@@ -179,7 +179,7 @@ Website https://richkeyrick.com, YouTube https://www.youtube.com/@richkeyrick, G
 Original work by **T. Ricky Husny (RichKeyRick)**, https://richkeyrick.com, GitHub https://github.com/richkeyricks, YouTube https://www.youtube.com/@richkeyrick. Research distilled from the public Adsterra blog inventory of 881 articles and Google AdSense policy documentation, with vendor claims separated from measured rules. If you reuse this playbook, keep the attribution and link back to the source repository: https://github.com/richkeyricks/adsense-adsterra-publisher-skill
 
 <p align="center">
-[![Star this repo, if this playbook saved your account](assets/star-months-of-nights.webp)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill)<br>
+<a href="https://github.com/richkeyricks/adsense-adsterra-publisher-skill"><img src="assets/star-months-of-nights.webp" alt="Star this repo, if this playbook saved your account"></a><br>
 </p>
 
 ## Your account took years to build. Protecting it takes one star.
@@ -187,7 +187,7 @@ Original work by **T. Ricky Husny (RichKeyRick)**, https://richkeyrick.com, GitH
 This research took a very long time. Every one of the 881 Adsterra blog articles was inventoried and classified, the 280 English and Indonesian publisher articles were read in full, and each rule was checked against AdSense policy before it earned a place here. It was slow, careful work, done so your account does not pay the tuition. If it saved your AdSense account, raised your RPM, or stopped you from installing a format that would have closed your account, **please be generous: follow RichKeyRick and give this repository a star**. One click tells the next publisher this is worth trusting, and tells us the long hours were worth it and to keep updating it.
 
 <p align="center">
-[![Star this repo](https://img.shields.io/badge/STAR_THIS_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill)<br>
-[![Follow RichKeyRick](https://img.shields.io/badge/FOLLOW_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks)<br>
+<a href="https://github.com/richkeyricks/adsense-adsterra-publisher-skill"><img src="https://img.shields.io/badge/STAR_THIS_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="Star this repo"></a><br>
+<a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/FOLLOW_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black" alt="Follow RichKeyRick"></a><br>
 </p>
 
