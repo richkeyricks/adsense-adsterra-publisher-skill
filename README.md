@@ -166,7 +166,7 @@ Website https://richkeyrick.com, YouTube https://www.youtube.com/@richkeyrick, G
 
 Original work by **T. Ricky Husny (RichKeyRick)**, https://richkeyrick.com, GitHub https://github.com/richkeyricks, YouTube https://www.youtube.com/@richkeyrick. Research distilled from the public Adsterra blog inventory of 881 articles and Google AdSense policy documentation, with vendor claims separated from measured rules. If you reuse this playbook, keep the attribution and link back to the source repository: https://github.com/richkeyricks/adsense-adsterra-publisher-skill
 
-[![Star this repo, if this playbook saved your account](assets/star-this-repo.webp)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill)
+[![Star this repo, if this playbook saved your account](assets/star-months-of-nights.webp)](https://github.com/richkeyricks/adsense-adsterra-publisher-skill)
 
 ## Your account took years to build. Protecting it takes one star.
 
