@@ -191,3 +191,4 @@ This research took a very long time. Every one of the 881 Adsterra blog articles
 <a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/FOLLOW_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black" alt="Follow RichKeyRick"></a> 
 </p>
 
+Copyright T. Ricky Husny (RichKeyRick).
