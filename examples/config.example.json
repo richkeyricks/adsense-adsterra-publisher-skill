@@ -1,0 +1,18 @@
+{
+  "site": "example.com",
+  "adsense_publisher_id": "pub-0000000000000000",
+  "adsterra_domain_id": 0,
+  "placements": {
+    "native_below_article": 0,
+    "banner_300x250": 0
+  },
+  "payout": {
+    "method": "paypal",
+    "minimum_usd": 25
+  },
+  "experiment": {
+    "window_days": 14,
+    "primary_metric": "page_rpm",
+    "guardrails": ["lcp", "cls", "session_depth", "complaints"]
+  }
+}
